@@ -1,9 +1,0 @@
-{
-  "extends": "@rocketseat/eslint-config/react",
-  
-  "rules": {
-    "react/no-unescaped-entities": 0, 
-    "camelcase" :"off",
-    "jsx-a11y/alt-text": [0]
-  }
-}

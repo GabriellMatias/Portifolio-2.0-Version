@@ -1,50 +1,35 @@
-import { FloatingButton } from '@/components/FloatingButton'
-import { Footer } from '@/components/Footer'
-import { Header } from '@/components/Header'
+import Image from 'next/image'
+import Link from 'next/link'
+import { ProjectCard, Site } from '@/components/Site'
+import { profile, projects } from '@/content/profile'
 
 export default function Home() {
-  return (
-    <>
-      <Header />
-      <section className="h-[100vh] mt-[-2rem] flex minMobile:my-24 flex-col items-center justify-center gap-20 mobile:mt-8 mobile:px-2">
-        <main className="flex items-center justify-evenly">
-          <article>
-            <h2 className="text-white font-bold text-3xl flex flex-col gap-4 minMobile:text-2xl">
-              Hello there 🖐️, My Name is{' '}
-              <span className="text-6xl text-blue-600 mobile:text-4xl minMobile:text-2xl">
-                {'<'}Gabriell.Matias {'/>'}
-              </span>
-            </h2>
-            <h3 className="text-white font-bold text-2xl mt-8 minMobile:text-xl">
-              I`m a full Stack Developer 💻.
-            </h3>
-            <h3 className="block mt-3">
-              <img
-                src="https://readme-typing-svg.demolab.com/?lines=Full+Stack+Developer!;JavaScript+programmer!;Python+programmer!;React+and+ReactNative!;FrontEnd+developer!;NodeJS+and+Python!&font=Fira%20Code&center=true&width=380&height=50&duration=4000&pause=1000"
-                alt="Example Usage - README Typing SVG"
-              />
-            </h3>
-          </article>
-          <aside className="tablet:hidden mobile:hidden">
-            <img src="/gifMatias.gif" alt="gif all devices" />
-          </aside>
-        </main>
-        <div className="flex flex-col items-center justify-center gap-4">
-          <h3 className="text-white font-bold text-2xl mt-10 minMobile:text-xl">
-            Come know me better 👇.
-          </h3>
-          <div className="flex items-center justify-center gap-9 tablet:flex-col mobile:flex-col">
-            <FloatingButton
-              ButtonName="Github"
-              ButtonLink="https:/github.com/GabriellMatias"
-            />
-            <FloatingButton ButtonName="About me" ButtonLink="/aboutMe" />
-            <FloatingButton ButtonName="Projects" ButtonLink="/projects" />
-          </div>
-        </div>
-      </section>
-
-      <Footer />
-    </>
-  )
+  return <Site description="Gabriel Matias, Java Tech Lead and backend-focused software engineer in Brasília. Selected work in fintech, public-sector automation and UML evaluation.">
+    <section className="hero">
+      <div>
+        <p className="eyebrow">SOFTWARE ENGINEER / BRASÍLIA, BRAZIL</p>
+        <h1>Gabriel <em>Matias.</em></h1>
+        <p className="hero-role">Java Tech Lead.</p>
+        <p className="lead">I build backend systems for high-volume workloads and automate repetitive work. My focus is Java, Spring Boot, distributed systems and leading teams that ship.</p>
+        <div className="actions"><Link className="button primary" href="/projects">See selected work <span aria-hidden="true">↗</span></Link><Link className="button secondary" href="/aboutMe">Experience & education</Link></div>
+      </div>
+      <figure className="portrait">
+        <Image src="/gabriel-matias.jpg" width={512} height={512} loading="eager" fetchPriority="high" alt="Gabriel Matias" />
+        <figcaption><span>Current focus</span><strong>Backend & technical leadership</strong></figcaption>
+      </figure>
+    </section>
+    <section className="content-section" aria-labelledby="highlights">
+      <p className="eyebrow">01 / CAREER IN NUMBERS</p><h2 id="highlights">Work that moves the needle.</h2>
+      <div className="metric-grid">
+        <div><strong>Millions</strong><span>records in an optimized financial workload</span></div>
+        <div><strong>Thousands</strong><span>weekly cases distributed with a Python tool</span></div>
+        <div><strong>7+</strong><span>colleagues on the team I lead at AGU</span></div>
+      </div>
+    </section>
+    <section className="content-section" aria-labelledby="selected">
+      <p className="eyebrow">02 / CASE STUDIES</p><h2 id="selected">Selected work.</h2>
+      <div className="project-grid">{projects.slice(0,3).map(project => <ProjectCard key={project.id} project={project} />)}</div>
+      <div className="actions"><Link className="text-link" href="/projects">Explore all projects ↗</Link><a className="text-link" href={profile.github}>GitHub ↗</a></div>
+    </section>
+  </Site>
 }
