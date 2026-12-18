@@ -10,6 +10,8 @@ const types = new Map([
   ['.css', 'text/css; charset=utf-8'],
   ['.svg', 'image/svg+xml'],
   ['.jpg', 'image/jpeg'],
+  ['.webp', 'image/webp'],
+  ['.pdf', 'application/pdf'],
   ['.json', 'application/json'],
 ])
 createServer(async (request, response) => {
@@ -22,4 +24,4 @@ createServer(async (request, response) => {
   } catch {
     response.writeHead(404, {'Content-Type': 'text/html; charset=utf-8'}).end(await readFile(resolve(directory, '404.html')).catch(() => 'Not found'))
   }
-}).listen(43729, '127.0.0.1')
+}).listen(Number(process.env.PORT ?? 43729), '127.0.0.1')

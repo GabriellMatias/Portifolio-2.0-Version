@@ -1,0 +1,333 @@
+[
+  {
+    "name": "vicentinos_app",
+    "group": "Frontend",
+    "description": "TypeScript web application for a Vincentian community group.",
+    "code": "https://github.com/GabriellMatias/vicentinos_app",
+    "demo": "https://vicentinos-app-pi.vercel.app"
+  },
+  {
+    "name": "got_to_ticket-API",
+    "group": "Backend",
+    "description": "Java ticket management API with an AWS S3 integration.",
+    "code": "https://github.com/GabriellMatias/got_to_ticket-API"
+  },
+  {
+    "name": "StoneChallengerDockerManager",
+    "group": "Backend",
+    "description": "Java coding challenge exploring Docker container management.",
+    "code": "https://github.com/GabriellMatias/StoneChallengerDockerManager"
+  },
+  {
+    "name": "enterprise-task-management",
+    "group": "Frontend",
+    "description": "Management tasks simple app maked in angular",
+    "code": "https://github.com/GabriellMatias/enterprise-task-management"
+  },
+  {
+    "name": "nlw-pocket-android-kt",
+    "group": "Mobile",
+    "description": "Android practice app built in Kotlin during Next Level Week.",
+    "code": "https://github.com/GabriellMatias/nlw-pocket-android-kt"
+  },
+  {
+    "name": "GoFinance-MobileApp",
+    "group": "Mobile",
+    "description": "Personal finance practice app for mobile.",
+    "code": "https://github.com/GabriellMatias/GoFinance-MobileApp"
+  },
+  {
+    "name": "RentCars-RestAPI",
+    "group": "Backend",
+    "description": "Second project learning NodeJS, Building an API and learning more about SOLID parametres",
+    "code": "https://github.com/GabriellMatias/RentCars-RestAPI",
+    "image": "/projects/rentcars-restapi.jpg"
+  },
+  {
+    "name": "Ignite-Gym-MobileApp",
+    "group": "Mobile",
+    "description": "Gym training app built during the Rocketseat React Native track.",
+    "code": "https://github.com/GabriellMatias/Ignite-Gym-MobileApp"
+  },
+  {
+    "name": "GymPass-CloneAPI",
+    "group": "Backend",
+    "description": "Api in nodeJS developer during the 3 module of rocketseat curse. An clone of gympass API, using solid concepts and following all app rules.",
+    "code": "https://github.com/GabriellMatias/GymPass-CloneAPI",
+    "image": "/projects/gympass-cloneapi.jpg"
+  },
+  {
+    "name": "RocketPay-CardReader",
+    "group": "Frontend",
+    "description": "Evento gratuito sobre JavaScript DOM fornecido pela Rocketseat",
+    "code": "https://github.com/GabriellMatias/RocketPay-CardReader",
+    "image": "/projects/rocketpay-cardreader.jpg"
+  },
+  {
+    "name": "Upfi-Images",
+    "group": "Frontend",
+    "description": "Challenger to use chakraUI and upload images using FaunaDb",
+    "code": "https://github.com/GabriellMatias/Upfi-Images",
+    "image": "/projects/upfi-images.jpg"
+  },
+  {
+    "name": "UI_Clone_GitHub",
+    "group": "Frontend",
+    "description": "GithubClone developer in react with darkMode",
+    "code": "https://github.com/GabriellMatias/UI_Clone_GitHub",
+    "image": "/projects/ui-clone-github.jpg"
+  },
+  {
+    "name": "NLW_CUP_Server",
+    "group": "Backend",
+    "description": "Server [BackEnd] da NLW_CUP, BootCamp Fornecido pela RocketSeat",
+    "code": "https://github.com/GabriellMatias/NLW_CUP_Server",
+    "image": "/projects/nlw-cup-server.jpg"
+  },
+  {
+    "name": "GoRestaurant-Website",
+    "group": "Frontend",
+    "description": "React Course 2021 Trail Module 02 Extra Challenge provided by Rocketseat.",
+    "code": "https://github.com/GabriellMatias/GoRestaurant-Website",
+    "image": "/projects/gorestaurant-website.jpg"
+  },
+  {
+    "name": "WatchMe-Website",
+    "group": "Frontend",
+    "description": "A project Using concepts of useState, useEffect, using Axios as a fake ai to pull the data of each movie.",
+    "code": "https://github.com/GabriellMatias/WatchMe-Website",
+    "image": "/projects/watchme-website.jpg"
+  },
+  {
+    "name": "FinAPI-NodeJS",
+    "group": "Backend",
+    "description": "First nodeJs project, A simple CRUD to learn about back end with node",
+    "code": "https://github.com/GabriellMatias/FinAPI-NodeJS",
+    "image": "/projects/finapi-nodejs.jpg"
+  },
+  {
+    "name": "React-Performace-Boost-Methods",
+    "group": "Backend",
+    "description": "An model of how to improve performace on react apps",
+    "code": "https://github.com/GabriellMatias/React-Performace-Boost-Methods",
+    "image": "/projects/react-performace-boost-methods.jpg"
+  },
+  {
+    "name": "RocketShoes-E-commerce",
+    "group": "Frontend",
+    "description": "Challenge 02 of module 02 of the rocketseat React course . This is a shopping cart hook.",
+    "code": "https://github.com/GabriellMatias/RocketShoes-E-commerce",
+    "image": "/projects/rocketshoes-e-commerce.jpg"
+  },
+  {
+    "name": "NodeJS-Working-With-Midlewares",
+    "group": "Backend",
+    "description": "Second challenger of ingnite, working with middlewares",
+    "code": "https://github.com/GabriellMatias/NodeJS-Working-With-Midlewares",
+    "image": "/projects/nodejs-working-with-midlewares.jpg"
+  },
+  {
+    "name": "NodeJs-3-Challenger",
+    "group": "Backend",
+    "description": "3 challenger of nodeJs curse provider by rocketseat",
+    "code": "https://github.com/GabriellMatias/NodeJs-3-Challenger",
+    "image": "/projects/nodejs-3-challenger.jpg"
+  },
+  {
+    "name": "User-API-Boosted",
+    "group": "Backend",
+    "description": "An challenger about nodeJS to create an user and give it adm roles",
+    "code": "https://github.com/GabriellMatias/User-API-Boosted",
+    "image": "/projects/user-api-boosted.jpg"
+  },
+  {
+    "name": "Tasks-API",
+    "group": "Backend",
+    "description": "Tasks-API developer in NODEJS",
+    "code": "https://github.com/GabriellMatias/Tasks-API",
+    "image": "/projects/tasks-api.jpg"
+  },
+  {
+    "name": "API-REST-NodeJS-2023",
+    "group": "Backend",
+    "description": "API-REST-NodeJS developer during rocketseatCurse",
+    "code": "https://github.com/GabriellMatias/API-REST-NodeJS-2023",
+    "image": "/projects/api-rest-nodejs-2023.jpg"
+  },
+  {
+    "name": "DailyDiet-API",
+    "group": "Backend",
+    "description": "DailyDiet api, to create and organizate your diets",
+    "code": "https://github.com/GabriellMatias/DailyDiet-API",
+    "image": "/projects/dailydiet-api.jpg"
+  },
+  {
+    "name": "Games-API-NodeJS",
+    "group": "Backend",
+    "description": "Challenger 02, of NodeJS curse -",
+    "code": "https://github.com/GabriellMatias/Games-API-NodeJS",
+    "image": "/projects/games-api-nodejs.jpg"
+  },
+  {
+    "name": "School-API-Django-REST",
+    "group": "Backend",
+    "description": "Django REST practice project for school records (course project).",
+    "code": "https://github.com/GabriellMatias/School-API-Django-REST",
+    "image": "/projects/school-api-django-rest.jpg"
+  },
+  {
+    "name": "Ignite-Blog",
+    "group": "Frontend",
+    "description": "First react Aplication, developement during the first module of rocketseat curse. learning the basics concepts about React",
+    "code": "https://github.com/GabriellMatias/Ignite-Blog",
+    "image": "/projects/ignite-blog.jpg"
+  },
+  {
+    "name": "NLW_CUP_MobileApplication",
+    "group": "Mobile",
+    "description": "React Native companion to the NLW World Cup bootcamp project.",
+    "code": "https://github.com/GabriellMatias/NLW_CUP_MobileApplication",
+    "image": "/projects/nlw-cup-mobileapplication.jpg"
+  },
+  {
+    "name": "NLW_CUP_WebApplication",
+    "group": "Frontend",
+    "description": "Aplicação Web da NLW_CUP, Bootcamp fornecido pela Rocketseat",
+    "code": "https://github.com/GabriellMatias/NLW_CUP_WebApplication",
+    "image": "/projects/nlw-cup-webapplication.jpg"
+  },
+  {
+    "name": "Pomodoro-Timer",
+    "group": "Frontend",
+    "description": "Project developed during the classes of module 02 of Rocketseat's React course.",
+    "code": "https://github.com/GabriellMatias/Pomodoro-Timer",
+    "demo": "https://pomodoro-react-rocketseat.vercel.app",
+    "image": "/projects/pomodoro-timer.jpg"
+  },
+  {
+    "name": "ToDo-List-2022Theme",
+    "group": "Frontend",
+    "description": "To-Do-List, concepts such as properties between components, useState were used in this project, changing, deleting and adding functionalities.",
+    "code": "https://github.com/GabriellMatias/ToDo-List-2022Theme",
+    "image": "/projects/todo-list-2022theme.jpg"
+  },
+  {
+    "name": "ToDo-List-2021Theme",
+    "group": "Frontend",
+    "description": "To-Do-List Challenge from RocketSeat's React course, however this to-do-list is a track from the 2021 course. It contains the same features as a normal todo-list.",
+    "code": "https://github.com/GabriellMatias/ToDo-List-2021Theme",
+    "image": "/projects/todo-list-2021theme.jpg"
+  },
+  {
+    "name": "SpaceTime-Web-Application",
+    "group": "Frontend",
+    "description": "Project developer during NLW-rocketseat",
+    "code": "https://github.com/GabriellMatias/SpaceTime-Web-Application",
+    "image": "/projects/spacetime-web-application.jpg"
+  },
+  {
+    "name": "SpaceTime-Server-Application",
+    "group": "Backend",
+    "description": "Project developer during NLW-rocketseat",
+    "code": "https://github.com/GabriellMatias/SpaceTime-Server-Application",
+    "image": "/projects/spacetime-server-application.jpg"
+  },
+  {
+    "name": "Spotify-Clone",
+    "group": "Frontend",
+    "description": "UiClone Spotifyy with tailwindcss and React",
+    "code": "https://github.com/GabriellMatias/Spotify-Clone",
+    "image": "/projects/spotify-clone.jpg"
+  },
+  {
+    "name": "DtMoney-Finance",
+    "group": "Frontend",
+    "description": "Application build on Rocketseat's ReactJS course. Basically it is an application to control personal finances",
+    "code": "https://github.com/GabriellMatias/DtMoney-Finance",
+    "image": "/projects/dtmoney-finance.jpg"
+  },
+  {
+    "name": "IgniteNews-Blog",
+    "group": "Frontend",
+    "description": "Projeto 03 da trilha de 2021 do curso de react da rocketseat",
+    "code": "https://github.com/GabriellMatias/IgniteNews-Blog",
+    "demo": "https://ig-news-aplication-rust.vercel.app/",
+    "image": "/projects/ignitenews-blog.jpg"
+  },
+  {
+    "name": "app-WhiteBoard-FigmaJam",
+    "group": "Frontend",
+    "description": "Clone App em react do Figma Jam",
+    "code": "https://github.com/GabriellMatias/app-WhiteBoard-FigmaJam",
+    "image": "/projects/app-whiteboard-figmajam.jpg"
+  },
+  {
+    "name": "World-Trip-Website",
+    "group": "Frontend",
+    "description": "DChallenger using ChackraUI on ReactJS",
+    "code": "https://github.com/GabriellMatias/World-Trip-Website",
+    "image": "/projects/world-trip-website.jpg"
+  },
+  {
+    "name": "Design_System",
+    "group": "Frontend",
+    "description": "Design system using storybooks and react to componentize applications and facilitate the construction of other future applications",
+    "code": "https://github.com/GabriellMatias/Design_System"
+  },
+  {
+    "name": "DashGo-Website",
+    "group": "Frontend",
+    "description": "Finance control platform built with Chakra UI. Fourth module of the rocketseat react course",
+    "code": "https://github.com/GabriellMatias/DashGo-Website",
+    "image": "/projects/dashgo-website.jpg"
+  },
+  {
+    "name": "Ignite-Shop",
+    "group": "Frontend",
+    "description": "A complete e-commerce with stripe API requests to bring products, prices and checkout",
+    "code": "https://github.com/GabriellMatias/Ignite-Shop",
+    "image": "/projects/ignite-shop.jpg"
+  },
+  {
+    "name": "Space-Traveling-Blog",
+    "group": "Frontend",
+    "description": "Rocketseat React Course 2021 Trail Module 03 Challenge. Blog with connection to prismic CMS API",
+    "code": "https://github.com/GabriellMatias/Space-Traveling-Blog",
+    "image": "/projects/space-traveling-blog.jpg"
+  },
+  {
+    "name": "figma-Tokens",
+    "group": "Frontend",
+    "description": "Figma4devs Curse, using tokens and components on figma",
+    "code": "https://github.com/GabriellMatias/figma-Tokens",
+    "image": "/projects/figma-tokens.jpg"
+  },
+  {
+    "name": "Github-Blog",
+    "group": "Frontend",
+    "description": ":rocket: Challenger 03 of react curse provider by rocketSeat, an application with requests to github API",
+    "code": "https://github.com/GabriellMatias/Github-Blog",
+    "image": "/projects/github-blog.jpg"
+  },
+  {
+    "name": "Ignite-EventPlataform-Website",
+    "group": "Frontend",
+    "description": "Clone of the Rocketseat Event Platform using api calls with Apollo and using GraphQl. Project developed during ignite lab 02",
+    "code": "https://github.com/GabriellMatias/Ignite-EventPlataform-Website",
+    "image": "/projects/ignite-eventplataform-website.jpg"
+  },
+  {
+    "name": "CoffeStore-E-commerce",
+    "group": "Frontend",
+    "description": "Application about a Coffee Store. Including a shopping cart, a typical intermediate challenge for the React course",
+    "code": "https://github.com/GabriellMatias/CoffeStore-E-commerce",
+    "image": "/projects/coffestore-e-commerce.jpg"
+  },
+  {
+    "name": "UI_Clone_StripeMenu",
+    "group": "Frontend",
+    "description": "Clone of menuStriper",
+    "code": "https://github.com/GabriellMatias/UI_Clone_StripeMenu",
+    "image": "/projects/ui-clone-stripemenu.jpg"
+  }
+]

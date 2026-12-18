@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { ProjectCard, Site } from '@/components/Site'
+import { ResumeLink } from '@/components/ResumeLink'
 import { profile, projects } from '@/content/profile'
 
 export default function Home() {
@@ -10,11 +11,13 @@ export default function Home() {
         <p className="eyebrow">SOFTWARE ENGINEER / BRASÍLIA, BRAZIL</p>
         <h1>Gabriel <em>Matias.</em></h1>
         <p className="hero-role">Java Tech Lead.</p>
+        <p className="typing-line hero-enter"><span aria-hidden="true">$</span> Java · Spring Boot · Distributed systems</p>
         <p className="lead">I build backend systems for high-volume workloads and automate repetitive work. My focus is Java, Spring Boot, distributed systems and leading teams that ship.</p>
-        <div className="actions"><Link className="button primary" href="/projects">See selected work <span aria-hidden="true">↗</span></Link><Link className="button secondary" href="/aboutMe">Experience & education</Link></div>
+        <div className="actions"><Link className="button primary" href="/projects">See selected work <span aria-hidden="true">↗</span></Link><ResumeLink /></div>
       </div>
-      <figure className="portrait">
-        <Image src="/gabriel-matias.jpg" width={512} height={512} loading="eager" fetchPriority="high" alt="Gabriel Matias" />
+      <figure className="hero-visual">
+        <div className="legacy-frame"><picture><source media="(prefers-reduced-motion: no-preference)" srcSet="/legacy-hero.webp" type="image/webp" /><Image src="/legacy-hero.jpg" width={720} height={490} loading="eager" fetchPriority="high" alt="" /></picture></div>
+        <Image className="hero-avatar" src="/gabriel-matias.jpg" width={136} height={136} loading="eager" alt="Gabriel Matias" />
         <figcaption><span>Current focus</span><strong>Backend & technical leadership</strong></figcaption>
       </figure>
     </section>

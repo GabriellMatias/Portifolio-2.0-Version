@@ -2,6 +2,7 @@ import Head from 'next/head'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useEffect, useState, type ReactNode } from 'react'
+import { ResumeLink } from '@/components/ResumeLink'
 import { profile, projects } from '@/content/profile'
 
 const nav = [
@@ -51,7 +52,7 @@ export function Site({ children, title, description }: { children: ReactNode, ti
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="site-header">
         <div className="wrap header-inner">
-          <Link className="brand" href="/" aria-label="Gabriel Matias, home"><span className="monogram" aria-hidden="true">GM</span><span>Gabriel Matias</span></Link>
+          <Link className="brand" href="/" aria-label="Gabriel Matias, home"><span className="monogram" aria-hidden="true">&lt;/&gt;</span><span>Gabriel Matias</span></Link>
           <nav aria-label="Main navigation">{nav.map(({path, label}) => <Link key={path} href={path} aria-current={pathname === path ? 'page' : undefined}>{label}</Link>)}</nav>
           <ThemeSwitch />
         </div>
@@ -60,7 +61,7 @@ export function Site({ children, title, description }: { children: ReactNode, ti
       <footer className="site-footer">
         <div className="wrap footer-inner">
           <p><strong>Gabriel Matias</strong><br />Software engineer · Brasília, Brazil</p>
-          <div><a href={profile.github}>GitHub ↗</a><a href={profile.linkedin}>LinkedIn ↗</a></div>
+          <div className="footer-links"><a href={profile.github}>GitHub ↗</a><a href={profile.linkedin}>LinkedIn ↗</a><ResumeLink /></div>
         </div>
       </footer>
     </>

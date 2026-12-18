@@ -1,4 +1,5 @@
 import { PageTitle, Site } from '@/components/Site'
+import { ResumeLink } from '@/components/ResumeLink'
 import { education, experience, profile } from '@/content/profile'
 
 export default function About() {
@@ -10,7 +11,7 @@ export default function About() {
       </section>
       <section aria-labelledby="education"><h2 id="education">Education & training</h2>
         <ul className="education">{education.map(entry => <li key={entry.title}><h3>{entry.title}</h3>{entry.school && <p>{entry.school}</p>}<p className="note">{entry.status}</p></li>)}</ul>
-        <a className="text-link" href={profile.linkedin}>Connect on LinkedIn ↗</a>
+        <div className="actions"><ResumeLink /><a className="text-link" href={profile.linkedin}>Connect on LinkedIn ↗</a></div>
       </section>
     </div>
   </Site>
